@@ -1,3 +1,4 @@
+
 @extends('layouts.app')
 
 @section('content')
@@ -167,6 +168,29 @@
         flex-shrink: 0;
     }
 
+    /* Tombol Logout */
+    .logout-form {
+        position: absolute;
+        top: 20px;
+        right: 60px;
+        z-index: 10;
+    }
+
+    .btn-logout {
+        background: #168bad;
+        color: white;
+        padding: 10px 18px;
+        border: 0;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn-logout:hover {
+        background: #07577d;
+    }
+
     .wave-container {
         position: absolute;
         bottom: 0;
@@ -185,7 +209,12 @@
 
     @media (max-width: 991.98px) {
         .hero {
-            padding: 30px 24px 100px;
+            padding: 75px 24px 100px;
+        }
+
+        .logout-form {
+            top: 15px;
+            right: 24px;
         }
 
         .hero-content {
@@ -215,11 +244,27 @@
 
 <div class="hero">
 
+    <form action="{{ route('logout') }}"
+          method="POST"
+          class="logout-form">
+
+        @csrf
+
+        <button type="submit" class="btn-logout">
+            <i class="bi bi-box-arrow-right"></i>
+            Logout
+        </button>
+
+    </form>
+
     <div class="hero-content">
 
         <div class="hero-left">
+
             <div class="hero-accent-line"></div>
+
             <h2>Selamat Datang Di</h2>
+
             <h1>Jurusan PPLG</h1>
 
             <div class="hero-badge">
@@ -227,6 +272,7 @@
             </div>
 
             <div class="hero-desc-row">
+
                 <p>
                     PPLG merupakan jurusan yang mempelajari
                     pemrograman, pembuatan aplikasi,
@@ -237,14 +283,20 @@
                     <i class="bi bi-book icon-book"></i>
                     <i class="bi bi-laptop icon-laptop"></i>
                 </div>
+
             </div>
 
             <div class="hero-image-wrapper">
-                <img src="{{ asset('images/lab.jpeg') }}" alt="Laboratorium PPLG">
+
+                <img src="{{ asset('images/lab.jpeg') }}"
+                     alt="Laboratorium PPLG">
+
             </div>
+
         </div>
 
         <div class="hero-right">
+
             <h3>
                 <i class="bi bi-hourglass-split"></i>
                 <span>Fasilitas Laboratorium</span>
@@ -264,17 +316,23 @@
                 <i class="bi bi-book"></i>
                 <span>Perangkat Pembelajaran</span>
             </div>
+
         </div>
 
     </div>
 
     <div class="wave-container">
-        <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+
+        <svg viewBox="0 0 1440 150"
+             preserveAspectRatio="none">
+
             <path
                 fill="#3697bc"
-                d="M0,45 C260,-15 540,120 820,90 C1080,60 1280,15 1440,55 L1440,150 L0,150 Z"
-            ></path>
+                d="M0,45 C260,-15 540,120 820,90 C1080,60 1280,15 1440,55 L1440,150 L0,150 Z">
+            </path>
+
         </svg>
+
     </div>
 
 </div>
