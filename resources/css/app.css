@@ -1,0 +1,431 @@
+
+/* =========================
+   DASAR WEBSITE
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #82c8df;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar-custom {
+    width: 100%;
+    min-height: 85px;
+    background: #ffffff;
+    padding: 12px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+    position: relative;
+    z-index: 10;
+}
+
+/* Logo dan nama jurusan */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #111111;
+    flex-shrink: 0;
+}
+
+/* Ukuran logo diperkecil */
+
+.brand img {
+    width: 35px;
+    height: 40px;
+    max-width: 35px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.brand strong {
+    font-size: 20px;
+    color: #087c89;
+}
+
+.brand p {
+    margin: 0;
+    font-size: 12px;
+    color: #333333;
+}
+
+/* Menu navigasi */
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-link {
+    color: #08749a !important;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 15px !important;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background: #d8f1f8;
+    border-radius: 20px;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.hero {
+    background: #82c8df;
+    width: 100%;
+    min-height: calc(100vh - 85px);
+    padding: 45px 55px 130px;
+    position: relative;
+    overflow: hidden;
+    color: #07577d;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-left {
+    width: 60%;
+}
+
+.hero-left h1 {
+    color: #071c2c;
+    font-size: 42px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.hero-left h2 {
+    color: #071c2c;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.hero-left p {
+    font-weight: 500;
+    line-height: 1.7;
+    max-width: 500px;
+}
+
+.hero-left img {
+    width: 280px;
+    height: 185px;
+    object-fit: cover;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   KARTU FASILITAS
+========================= */
+
+.hero-right {
+    width: 35%;
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 20px;
+    height: fit-content;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+}
+
+.hero-right h3 {
+    font-size: 20px;
+    color: #08709a;
+    margin-bottom: 20px;
+}
+
+.facility {
+    padding: 18px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #76b8ce;
+    font-weight: bold;
+    color: #08749a;
+}
+
+
+/* =========================
+   GELOMBANG BIRU
+========================= */
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: #3697bc;
+
+    clip-path: polygon(
+        0 30%,
+        15% 0,
+        35% 65%,
+        55% 100%,
+        75% 45%,
+        100% 65%,
+        100% 100%,
+        0 100%
+    );
+}
+
+
+/* =========================
+   HALAMAN DATA GURU
+========================= */
+
+.data-guru {
+    background: #82c8df;
+    min-height: calc(100vh - 85px);
+    padding: 50px 30px;
+}
+
+.data-guru h1 {
+    color: #092d43;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.table-container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead th {
+    background: #08749a;
+    color: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
+
+.table tbody td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+
+/* =========================
+   HALAMAN TENTANG
+========================= */
+
+.tentang {
+    background: #82c8df;
+    min-height: calc(100vh - 85px);
+    padding: 50px 20px;
+}
+
+.tentang h1 {
+    color: #092d43;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profil-card {
+    background: #ffffff;
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.profil-card p {
+    color: #24536b;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar-custom {
+        padding: 10px 15px;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+
+    .brand img {
+        width: 30px;
+        height: 35px;
+    }
+
+    .brand strong {
+        font-size: 16px;
+    }
+
+    .brand p {
+        font-size: 11px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        gap: 3px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        padding: 8px 10px !important;
+    }
+
+
+    /* Dashboard */
+
+    .hero {
+        padding: 30px 20px 110px;
+        min-height: calc(100vh - 70px);
+    }
+
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 30px;
+    }
+
+    .hero-left h2 {
+        font-size: 21px;
+    }
+
+    .hero-left img {
+        width: 100%;
+        height: 220px;
+        margin: 15px 0;
+    }
+
+
+    /* Kartu fasilitas */
+
+    .hero-right {
+        margin-top: 15px;
+        padding: 20px;
+    }
+
+    .hero-right h3 {
+        font-size: 18px;
+    }
+
+    .facility {
+        padding: 15px;
+    }
+
+
+    /* Data guru */
+
+    .data-guru {
+        padding: 30px 15px;
+    }
+
+    .data-guru h1 {
+        font-size: 25px;
+    }
+
+    .table {
+        min-width: 550px;
+    }
+
+
+    /* Halaman tentang */
+
+    .tentang {
+        padding: 30px 15px;
+    }
+
+    .profil-card {
+        padding: 20px;
+    }
+
+    /* =========================
+   MEMPERKECIL LOGO PPLG
+========================= */
+
+.navbar-custom img,
+.navbar img,
+.navbar-brand img,
+.brand img,
+.logo img,
+header img {
+    width: 35px !important;
+    height: 40px !important;
+    max-width: 35px !important;
+    max-height: 40px !important;
+    object-fit: contain !important;
+}
+
+/* Mengatur posisi logo dan tulisan */
+.navbar-custom .brand,
+.navbar .navbar-brand,
+header .brand,
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Ukuran logo untuk tampilan HP */
+@media (max-width: 768px) {
+    .navbar-custom img,
+    .navbar img,
+    .navbar-brand img,
+    .brand img,
+    .logo img,
+    header img {
+        width: 30px !important;
+        height: 35px !important;
+        max-width: 30px !important;
+        max-height: 35px !important;
+    }
+}
+}
